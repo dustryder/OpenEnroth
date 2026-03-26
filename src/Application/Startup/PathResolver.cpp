@@ -94,6 +94,9 @@ static std::vector<std::string> resolvePaths(Environment *environment, const Pat
     std::string internalPath = environment->path(PATH_ANDROID_STORAGE_INTERNAL);
     if (!internalPath.empty())
         result.push_back(internalPath);
+    std::string configPath = environment->getenv("OE_MM7_PATH");
+    if (!configPath.empty())
+        result.push_back(configPath);
     // TODO(captainurist): need a mechanism to show user-visible errors. Commenting out for now.
     //if (ANDROID && result.empty())
     //    platform->showMessageBox("Device currently unsupported", "Your device doesn't have any storage so it is unsupported!");

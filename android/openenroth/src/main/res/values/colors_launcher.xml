@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher palette — dark charcoal with amber accent -->
+    <color name="launcher_bg">#111318</color>
+    <color name="launcher_surface">#0D0F13</color>
+    <color name="launcher_accent">#C8922A</color>
+    <color name="launcher_on_accent">#0D0F13</color>
+    <color name="launcher_divider">#2A2D35</color>
+    <color name="launcher_tab_bar">#16191F</color>
+    <color name="launcher_text_primary">#E8E8E8</color>
+    <color name="launcher_text_secondary">#808080</color>
+    <color name="launcher_tab_selected_bg">#1E2128</color>
+    <color name="launcher_tab_unselected_bg">#16191F</color>
+    <color name="launcher_tab_selected_text">#C8922A</color>
+    <color name="launcher_tab_unselected_text">#808080</color>
+    <color name="switch_thumb_on">#C8922A</color>
+    <color name="switch_thumb_off">#555555</color>
+    <color name="switch_track_on">#7A5518</color>
+    <color name="switch_track_off">#2A2D35</color>
+</resources>
